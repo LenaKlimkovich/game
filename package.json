@@ -114,6 +114,7 @@
     "http-parser-js": "^0.5.10",
     "http-proxy": "^1.18.1",
     "http-proxy-middleware": "^2.0.9",
+    "http-server": "^14.1.1",
     "hyperdyperid": "^1.2.0",
     "iconv-lite": "^0.4.24",
     "import-local": "^3.2.0",
@@ -278,7 +279,7 @@
     "webpack-dev-server": "^5.2.3"
   },
   "scripts": {
-    "start": "webpack serve --mode development",
+    "serve": "http-server dist",
     "test": "echo \"Error: no test specified\" && exit 1",
     "build": "webpack --mode production"
   },
